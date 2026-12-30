@@ -21,7 +21,7 @@ Visiting Student | Fall 2026
 
 A multi-tenant defect tracking platform supporting role-based access control, tenant isolation, and defect lifecycle management.
 
-`Python` `Django REST Framework` `PostgreSQL` `Docker`
+`Python` `Django REST Framework` `PostgreSQL`
 
 ### [TOMALOOK](https://github.com/eric021129/TOMALOOK)
 
