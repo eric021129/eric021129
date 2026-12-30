@@ -17,13 +17,13 @@ Visiting Student | Fall 2026
 
 ## Selected Projects
 
-### [BetaTrax](https://github.com/eric021129/COMP-3297-BetaTrax/tree/master)
+### [BetaTrax](https://github.com/eric021129/BetaTrax/tree/master)
 
 A multi-tenant defect tracking platform supporting role-based access control, tenant isolation, and defect lifecycle management.
 
 `Python` `Django REST Framework` `PostgreSQL` `Docker`
 
-### TOMALOOK
+### [TOMALOOK](https://github.com/eric021129/TOMALOOK)
 
 A mobile-first web prototype for makeup discovery, designed to help users explore and discover makeup looks through an intuitive interface.
 
