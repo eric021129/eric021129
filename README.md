@@ -29,7 +29,7 @@ A mobile-first web prototype for makeup discovery, designed to help users explor
 
 `JavaScript` `React` `Vite`
 
-### Airbnb Superhost Classification
+### [Airbnb Superhost Classification](https://github.com/eric021129/airbnb-superhost-classification)
 
 A machine learning project investigating factors associated with Superhost status using a dataset of 27,232 Airbnb listings.
 
